@@ -1,10 +1,10 @@
 'use client';
 import Link from 'next/link';
-import { ArrowRight, ArrowUpRight, GraduationCap, Factory, Sprout, ShieldCheck, Cpu, Wrench, CircuitBoard } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, GraduationCap, Factory, Sprout, ShieldCheck, Cpu, HeartPulse } from 'lucide-react';
 import { motion } from 'framer-motion';
 const offerings = [
- {icon:GraduationCap,no:'01',title:'Education & workforce',subtitle:'Teach the people who will build what comes next.',body:'Hands-on robotics education, practical AI programmes, educator enablement and workforce training designed to turn curiosity into capability.',tags:['Robotics kits','STEM curriculum','Technical training']},
- {icon:Factory,no:'02',title:'Industrial & logistics',subtitle:'Make operations more capable, safe and resilient.',body:'Automation and robotic systems for manufacturing, warehousing, inspection and the movement of goods—designed around your operation.',tags:['Autonomous mobile robots','Industrial automation','Inspection']},
+ {icon:GraduationCap,no:'01',title:'Education & workforce',subtitle:'Build ability, not just another project.',body:'Seraph brings Robotics and AI education to primary, secondary and tertiary schools with a strong technical foundation. Our programmes develop the engineering judgement, problem-solving depth and practical capability learners need to address real-world challenges and compete globally.',tags:['Primary school','Secondary school','Tertiary education','Robotics & AI']},
+ {icon:HeartPulse,no:'02',title:'Medical robotics',subtitle:'Expand access to safer, modern healthcare.',body:'Nigeria needs greater access to reliable diagnostics, rehabilitation, surgical support and connected medical technology. Seraph is developing and advocating for medical robotics that strengthens healthcare professionals and helps essential services reach more people.',tags:['Surgical assistance','Rehabilitation','Diagnostics','Remote care']},
  {icon:Sprout,no:'03',title:'Everyday & agriculture',subtitle:'Useful technology for essential work and daily life.',body:'Accessible robotic tools that support agriculture, infrastructure, local services and the people who keep communities moving.',tags:['Agriculture','Field robotics','Service systems']},
  {icon:ShieldCheck,no:'04',title:'Safety & security',subtitle:'Give people better information in difficult environments.',body:'Human-centered platforms for remote inspection, hazardous-site assessment and public safety. Our approach prioritizes oversight, accountability and responsible deployment.',tags:['Remote inspection','Hazard assessment','Human oversight']}
 ];
